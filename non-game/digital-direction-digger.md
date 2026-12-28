@@ -3,6 +3,13 @@
 
 ## Future To-Do / Optional
 
+GAMEPLAY: When arrows are "oriented randomly" ... machines don't push each other out of the way when moving, because they're not all moving in the same line! (Example: Row 3 contains only one machine. Its arrow points up. There's another machine above it. THAT machine does not move, because it's not in row 3. And so now we have two machines in the same spot.)
+
+* I allowed this for now as it's just a logical consequence of the rules.
+* But we can "fix" this by checking in `is_valid()` if the other machine blocking us is influenced by the same arrow (this turn). If not, we can never move into that space (because the other machine will not move).
+
+
+
 GENERATION: Already decide some arrows are brittle/limited _during generation_, so we can refuse further moves based on that for more variety?
 
 Consider an alternative OBJECTIVE of **clearing the whole screen** ("visiting every cell at least once").
