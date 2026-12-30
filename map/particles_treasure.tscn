@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://xurt35vc4xa6"]
 
-[ext_resource type="Texture2D" uid="uid://crm0nybpv13jv" path="res://puzzle-framework/effects/particles/sparkle.png" id="1_jwtug"]
+[ext_resource type="Texture2D" uid="uid://crm0nybpv13jv" path="res://puzzle-framework/parts/effects/particles/sparkle.png" id="1_jwtug"]
 [ext_resource type="Script" uid="uid://bbv1rrix5da03" path="res://map/particles_treasure.gd" id="2_6jcrh"]
 
 [sub_resource type="Curve" id="Curve_n3o0a"]

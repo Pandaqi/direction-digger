@@ -5,7 +5,7 @@
 [ext_resource type="Material" uid="uid://diyvhknr75s2s" path="res://map/cells/treasure_blend_material.tres" id="3_glfqj"]
 [ext_resource type="Shader" uid="uid://ch0ujsn6u3x0n" path="res://map/cells/terrain_dissolve_shader.gdshader" id="4_hnh3j"]
 [ext_resource type="PackedScene" uid="uid://invbag5uje1d" path="res://map/arrows/arrow_simplified.tscn" id="4_n6jdi"]
-[ext_resource type="Shader" uid="uid://ceg2wu0qgmgb3" path="res://puzzle-framework/effects/shaders/shine_animated.gdshader" id="5_0026a"]
+[ext_resource type="Shader" uid="uid://ceg2wu0qgmgb3" path="res://puzzle-framework/parts/effects/shaders/shine_animated.gdshader" id="5_0026a"]
 [ext_resource type="PackedScene" uid="uid://b01036ulp0fuv" path="res://map/machines/machine_simplified.tscn" id="8_hnh3j"]
 [ext_resource type="Texture2D" uid="uid://34vhrl08tuv7" path="res://map/cells/terrain-gold.png" id="8_s0dps"]
 

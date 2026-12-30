@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="PuzzleTutorialStage" format=3 uid="uid://dy0irguyoe5bj"]
 
 [ext_resource type="AudioStream" uid="uid://b7gqe1lqcwd28" path="res://ui/tutorial/audio/female/tut-easy.ogg" id="1_n3csw"]
-[ext_resource type="Script" uid="uid://dbnf0revlghrs" path="res://puzzle-framework/tutorial/puzzle_tutorial_stage.gd" id="1_nocn2"]
+[ext_resource type="Script" uid="uid://dbnf0revlghrs" path="res://puzzle-framework/parts/tutorial/puzzle_tutorial_stage.gd" id="1_nocn2"]
 [ext_resource type="Texture2D" uid="uid://cl0rn4j1oeomb" path="res://ui/tutorial/images/tut-easy.png" id="2_815vq"]
 
 [resource]
