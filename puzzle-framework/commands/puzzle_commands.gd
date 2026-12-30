@@ -27,14 +27,41 @@ var solution : Array[PuzzleCommand] = []
 ## If we allow giving a hint at any moment, we need to manually track the turn number and set it here too
 var solution_index := -1
 
+## The maximum number of turns/moves we're allowed to make
+var max_turns := -1
+
 signal do_all_finished()
 signal do_started(cmd:PuzzleCommand)
 signal do_finished(cmd:PuzzleCommand)
 signal undo_started(commands:Array[PuzzleCommand])
 signal undo_finished(commands:Array[PuzzleCommand])
 
+signal turns_changed(cur_turn:int, max_turns:int)
+signal turns_exhausted()
+
+func _on_do_finished(cmd:PuzzleCommand) -> void:
+	if not cmd.starts_new_turn: return
+	refresh_turns()
+
+func _on_undo_finished(_cmds:Array[PuzzleCommand]) -> void:
+	refresh_turns()
+
+func _on_puzzle_started() -> void:
+	refresh_turns()
+
 func has_turns() -> bool:
 	return count() > 0
+
+func refresh_turns() -> void:
+	if generating: return
+	
+	var cur_turn := get_turn()
+	turns_changed.emit(cur_turn, max_turns)
+	if max_turns != -1 and cur_turn >= max_turns:
+		turns_exhausted.emit()
+
+func get_turn() -> int:
+	return count()
 
 func count() -> int:
 	return history.size()
@@ -47,6 +74,10 @@ func prepare_for_play(vis) -> void:
 	visualizer = vis
 	play_audio = true
 	generating = false
+	
+	do_finished.connect(_on_do_finished)
+	undo_finished.connect(_on_undo_finished)
+	PuzzleFramework.puzzle_started.connect(_on_puzzle_started)
 
 func get_current_turn() -> Array[PuzzleCommand]:
 	var arr : Array[PuzzleCommand] = []
@@ -117,6 +148,7 @@ func undo_all_turns() -> void:
 func set_solution(s:Array[PuzzleCommand]) -> void:
 	solution = s
 	solution_index = -1
+	max_turns = solution.size()
 
 func get_solution_for_turn(idx:int) -> PuzzleCommand:
 	if idx < 0  or idx >= solution.size(): return null
