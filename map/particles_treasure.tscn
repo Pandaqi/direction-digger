@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://xurt35vc4xa6"]
 
 [ext_resource type="Texture2D" uid="uid://crm0nybpv13jv" path="res://puzzle-framework/parts/effects/particles/sparkle.png" id="1_jwtug"]
-[ext_resource type="Script" uid="uid://bbv1rrix5da03" path="res://map/particles_treasure.gd" id="2_6jcrh"]
+[ext_resource type="Script" uid="uid://c4dggr7treasu" path="res://map/particles_treasure.gd" id="2_6jcrh"]
 
 [sub_resource type="Curve" id="Curve_n3o0a"]
 _data = [Vector2(0, 0), 0.0, 10.899474, 0, 0, Vector2(0.087378636, 1), 0.0, 0.0, 0, 0, Vector2(0.48932034, 0.992674), -0.15462673, -0.15462673, 0, 0, Vector2(1, 0), -2.1222527, 0.0, 0, 0]
